@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>隐私政策 · 堪舆工作台</title>
+<style>
+:root{--ink:#0e1113;--card:#151a1d;--gold:#c9a961;--text:#e8e6e1;--muted:#9aa0a6;--line:rgba(201,169,97,.22)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--text);font:16px/1.9 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:56px 22px 80px}
+.brand{font-size:13px;letter-spacing:.32em;color:var(--gold);text-transform:uppercase}
+h1{font-size:30px;line-height:1.35;margin:14px 0 8px;font-weight:600}
+.meta{color:var(--muted);font-size:13px;margin-bottom:30px}
+h2{font-size:18px;margin:34px 0 10px;color:var(--gold);font-weight:600}
+p{margin:0 0 12px}
+ul{margin:0 0 14px;padding-left:22px}
+li{margin:7px 0}
+a{color:var(--gold);text-decoration:none;border-bottom:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;margin:10px 0 18px;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--gold);font-weight:600;font-size:13px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="brand">KANYU WORKBENCH</div>
+<h1>隐私政策</h1>
+<div class="meta">更新日期：2026年12月5日 · 生效日期：2026年12月5日 · 适用版本：1.0 及以后</div>
+
+<p>「堪舆工作台」（以下简称"本应用"）由独立开发者洪子涵开发。我们深知个人信息对你的重要性，并严格按照《中华人民共和国个人信息保护法》《中华人民共和国数据安全法》及 Apple App Store 隐私规范处理你的信息。</p>
+
+<p><b>一句话概括：本应用不设自建业务服务器，不注册账号，不采集设备标识，不做跨应用追踪；你的案卷数据只存在于你的设备与你自己开启的 iCloud 私有空间。</b></p>
+
+<h2>一、我们处理哪些信息</h2>
+<table>
+<tr><th>信息类型</th><th>使用场景</th><th>处理方式</th></tr>
+<tr><td>精确位置（经纬度、海拔、航向）</td><td>罗盘真北与磁偏角校准、Apple 地图定位、地形与山势还原</td><td>仅在设备本地计算；拒绝授权后可手动输入坐标或手工转盘</td></tr>
+<tr><td>相机实时画面</td><td>实景 AR 罗盘叠加、现场方位勘测</td><td>内存实时渲染，不录制、不落盘、不上传</td></tr>
+<tr><td>你选择的户型图 / 3D 模型</td><td>导入后建模与测量</td><td>通过系统安全选择器（PhotosPicker / FileImporter）按次授权，仅在本地处理</td></tr>
+<tr><td>案卷、罗盘书签、标注与偏好</td><td>你的工作数据</td><td>默认仅存本机；开启 iCloud 同步后存于你本人的 Apple iCloud 私有容器</td></tr>
+<tr><td>订阅状态</td><td>校验 Pro 权益</td><td>由 Apple StoreKit 2 在设备端处理，我们仅读取"是否有效"的凭据结果</td></tr>
+</table>
+
+<p>我们<b>不收集</b>：姓名、手机号、身份证件、通讯录、短信、剪贴板、相册全库、IDFA/IDFV、设备唯一标识、精确行为埋点。</p>
+
+<h2>二、系统权限说明</h2>
+<ul>
+<li><b>位置（使用期间）</b>：仅在你使用罗盘校准、地图定位与地形勘测时读取，不在后台持续定位。</li>
+<li><b>相机</b>：仅在你主动进入 AR 实景页面时调用。</li>
+<li><b>本地网络</b>：仅在你手动开启"iPhone ↔ Mac 局域网镜像"时用于同一 Wi-Fi 下的点对点同步，局域网内数据不经任何中转服务器。</li>
+<li><b>iCloud 文档</b>：仅在你开启同步时写入你个人的 iCloud 容器。</li>
+<li><b>通知</b>：仅用于你自行设置的择日提醒。</li>
+</ul>
+<p>以上权限均可随时在系统「设置 → 堪舆工作台」中关闭，关闭后核心功能仍可通过手动输入方式使用。</p>
+
+<h2>三、第三方共享</h2>
+<p>本应用<b>未接入任何第三方 SDK</b>：无广告 SDK、无统计分析 SDK、无社交登录 SDK、无崩溃采集 SDK、无境外地理接口。地图与地名检索完全由 Apple 原生 MapKit 提供，受 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a> 约束。我们不出售、不出租、不交换你的任何信息。</p>
+
+<h2>四、地理与地形数据的说明</h2>
+<p>应用内置的白云山一带 3D 地形由公开的 SRTM / Mapzen Terrarium 高程数据离线烘焙生成，随安装包分发，运行时<b>不联网请求任何地形服务</b>，也不回传你的坐标。该地形仅用于山势形态的示意性呈现，<b>不构成测绘成果，不作为测量、工程或法律依据</b>；正式测量的坐标与高程请以具有测绘资质的机构出具的结果为准。</p>
+
+<h2>五、数据存储与删除</h2>
+<ul>
+<li>本机数据：可在「设置 → 清除全部本地数据」一键彻底删除案卷、书签与缓存。</li>
+<li>iCloud 数据：可在项目列表删除，或在系统「设置 → Apple ID → iCloud → 管理账户存储」中移除。</li>
+<li>卸载应用后，本机数据随之删除；iCloud 中的副本需按上一条手动清理。</li>
+<li>我们不保留任何服务器侧副本，因此不存在"申请导出/删除服务器数据"的流程。</li>
+</ul>
+
+<h2>六、未成年人</h2>
+<p>本应用面向成年专业用户与传统文化爱好者，不主动面向未满 14 周岁的儿童收集任何信息。若监护人发现未成年人在无监护下使用，可自行删除本地数据。</p>
+
+<h2>七、政策更新</h2>
+<p>当功能或法规发生变化时，我们会更新本政策并修改页面顶部的日期；涉及处理方式实质变化的，会在应用内以显著方式提示。</p>
+
+<h2>八、联系我们</h2>
+<p>隐私相关问题、投诉或权利行使请求，请发送邮件至 <a href="mailto:0927hzh@gmail.com">0927hzh@gmail.com</a>，我们将在 15 个工作日内答复。</p>
+
+<footer>开发者：洪子涵 · 主体备案号：辽ICP备2025071075号 · <a href="./index.html">返回首页</a></footer>
+</div>
+</body>
+</html>
